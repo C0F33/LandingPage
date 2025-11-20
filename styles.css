@@ -1,0 +1,170 @@
+
+html{
+    width: 100vw;
+    background-color: #1f2937;
+    
+}
+header{
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+    background-color: #1f2937;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+
+header ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    color: white;
+
+}
+li{
+    list-style: none;
+   
+}
+a{
+    text-decoration: none;
+    color: white;
+  
+}
+header img{
+    width: 50px;
+    height: 50px;
+}
+.card-content{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    justify-content: flex-start;
+}
+.card{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #3882F6;
+    border-radius: 25%;
+    padding: 16px;
+    
+    
+}
+.card img{
+   height: 100px;
+    width: auto;
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+}
+.Card-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 16px;
+    margin: auto;
+    gap: 16px;
+    
+}
+.quote-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px;
+    background-color: #E5E7EB;
+    margin-top: 100px;
+}
+.call-to-action-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    margin: auto;
+    
+}
+h3{
+    text-align: center;
+}
+.quote-container{
+    display: flex;
+    justify-content: center;
+    padding: 85px;
+    
+}
+
+.quote-container .writer{
+    display: flex;
+    left: 100px;
+    
+    
+}
+
+
+.container-about-me{
+    justify-content: space-around;
+    gap: 16px;
+    background-color: #1f2937;
+    text-align: start;
+    color: white;
+    padding: 48px;
+    text-wrap: wrap;
+}
+.container-about-me button{
+    width: 75px;
+}
+
+.container-about-me img{
+    position: relative;
+    width: 300px;
+}
+.container-about-me-text{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+.container-about-me p{
+    justify-content: space-between;
+    align-items: flex-end;
+}
+.container-about-me button{
+   border: none;
+    color: white;
+    border-radius: 10% / 30px;
+    background-color: #3882F6;
+    
+}
+.call-to-action{
+    color: white;
+    background-color: #3882F6;
+    padding: 32px;
+    border-radius: 5% / 30px;
+}
+.call-to-action button{
+    background-color: #3882F6;
+    color: white;
+    border-radius: 10% / 30px;
+    border: solid white;
+}
+footer{
+    position: sticky;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1f2937;
+    width: 100%;
+    height: 50px;
+    color: white;
+    
+}
+body{
+    background-color: white;
+}
